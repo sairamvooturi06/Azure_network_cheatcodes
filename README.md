@@ -1,5 +1,6 @@
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Azure Network Cheatcodes</title>
+<title>Azure Network Cheatscodes</title>
 <meta name="claude:search" content="A searchable reference manual for Azure networking: hub and spoke, Virtual WAN, subnet sizing, routing, gateways, firewall, DNS and limits. Pick a topic in the sidebar or search across all of them.">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
 <style>
