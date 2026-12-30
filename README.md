@@ -1,7 +1,5 @@
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Azure Network Cheatscodes</title>
-<meta name="claude:search" content="A searchable reference manual for Azure networking: hub and spoke, Virtual WAN, subnet sizing, routing, gateways, firewall, DNS and limits. Pick a topic in the sidebar or search across all of them.">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<title>Azure Network Cheatsheet</title>
 <style>
 :root{color-scheme:light;--bg:#f5f7fa;--bg-card:#fff;--bg-card-hover:#eaf1fb;--border:#d5dce6;--text:#152033;--text-muted:#556277;--azure-blue:#0a5fc2;--azure-light:#0a57b0;--green:#3d6b10;--yellow:#875b00;--red:#b3242f;--orange:#a14d00;--purple:#5b3fbf;--cyan:#006d75;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101826;--bg-card:#172235;--bg-card-hover:#1f2d46;--border:#2d3c57;--text:#e8eef8;--text-muted:#a3b1c8;--azure-blue:#4c9be8;--azure-light:#80bdf5;--green:#a3d466;--yellow:#f4c04e;--red:#ff8b94;--orange:#ffa152;--purple:#c0b0ff;--cyan:#4fd3dc}}
